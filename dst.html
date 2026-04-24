@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Device Support Tool - Nora's Portfolio</title>
+  <meta name="description" content="Case study: Empowering Support Agents with Cloud-Based Remote Servicing">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alice&family=Capriola&family=Rethink+Sans:wght@600&family=Spectral:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/case-study.css">
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="cs-hero">
+    <a href="/" class="btn btn-secondary cs-back-btn">Close</a>
+    <div class="cs-hero-mockup">
+      <img src="/images/dst/hero-laptop.png" alt="Device Support Tool application shown on a MacBook" class="cs-hero-image">
+    </div>
+  </section>
+
+  <!-- Project Overview -->
+  <section class="cs-overview">
+    <header class="cs-overview-header">
+      <div class="cs-overview-intro">
+        <span class="cs-category">Device Support Tool</span>
+        <h1 class="cs-title">Empowering Support Agents with Cloud-Based Remote Servicing</h1>
+      </div>
+
+      <div class="cs-overview-body">
+        <div class="cs-overview-content">
+          <div class="cs-block">
+            <h3 class="cs-label">The Challenge</h3>
+            <p class="cs-body-text cs-indent">Lexmark's support process was stuck in a game of "technical telephone." Agents relied on customers to relay device details &mdash; customers who often weren't near the printer or lacked technical knowledge. Internally, agents were limited to slow, cluttered Power BI dashboards with minimal actionable data. This friction led to long call times, high technician dispatch costs, and a frustrated customer base.</p>
+          </div>
+
+          <div class="cs-block">
+            <h3 class="cs-label">The Solution</h3>
+            <p class="cs-body-text cs-indent">The Device Servicing Tool (DST) is a purpose-built, cloud-based command center. It allows Technical Support Agents to diagnose and fix devices remotely in real-time, often without the customer even needing to be on the line.</p>
+            <p class="cs-body-text cs-indent"><strong class="cs-label-inline">The Bottom Line:</strong> Projected <strong class="cs-label-inline">$10M annual savings</strong> in call center efficiency and reduced technician dispatches.</p>
+          </div>
+
+          <a href="#design-concepts" class="btn btn-primary">Jump to Design</a>
+        </div>
+
+        <aside class="cs-overview-sidebar">
+          <div class="cs-sidebar-section">
+            <div class="cs-sidebar-item">
+              <span class="cs-sidebar-heading">My Role:</span>
+              <ul>
+                <li>UX/UI Lead</li>
+                <li>Lead Researcher</li>
+              </ul>
+            </div>
+            <ul>
+              <li>UX/UI Lead</li>
+              <li>Accessibility Specialist</li>
+              <li>Systems Strategist</li>
+            </ul>
+          </div>
+
+          <div class="cs-sidebar-section cs-sidebar-section--last">
+            <span class="cs-sidebar-heading">Timeline: 1 Year</span>
+          </div>
+        </aside>
+      </div>
+    </header>
+  </section>
+
+  <!-- The Full Story -->
+  <section class="cs-section-heading">
+    <h2 class="cs-heading-red">The Full Story</h2>
+  </section>
+
+  <!-- Identifying the Need -->
+  <section class="cs-content-section">
+    <div class="cs-two-col">
+      <div class="cs-col">
+        <div class="cs-block">
+          <h3 class="cs-label">Identifying the need</h3>
+          <div class="cs-body-text cs-indent">
+            <p>I designed and conducted a 3 day workshop with 29 leaders from across the business, focused on identifying high value problems that would encourage enterprise customers moving to our cloud offerings.</p>
+            <p>During this time I broke leaders into small groups to participate in a series of activities that would allow them to collaborate and share ideas before bringing the best ideas to the large group for voting and prioritization.</p>
+            <p>After 3 rounds of voting and discussions, the ability to solve customer issues remotely, in real time without needing a technician was voted as the highest value problem to solve.</p>
+          </div>
+        </div>
+        <div class="cs-callout">
+          <p class="cs-label">This project is valued at 10 Million in service cost savings</p>
+        </div>
+      </div>
+      <div class="cs-col">
+        <img src="/images/dst/workshop-collage.png" alt="Figjam workshop board with sticky notes and voting" class="cs-image" loading="lazy">
+        <p class="cs-caption">Figjam workshop board</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Discovery Research -->
+  <section class="cs-content-section">
+    <p class="cs-section-subtitle">Discovery Research</p>
+
+    <div class="cs-two-col cs-two-col--research">
+      <div class="cs-col">
+        <div class="cs-block">
+          <h3 class="cs-label">Identifying the pain points</h3>
+          <p class="cs-body-text cs-indent">I knew I couldn't design this from an "ivory tower." To understand the baggage of past failed solutions, I started a multi-step investigation:</p>
+        </div>
+
+        <div class="cs-block">
+          <ol class="cs-numbered-list">
+            <li>
+              <strong class="cs-label-inline">Journey Mapping - Shadowing and interviews</strong>
+              <ul><li>Watched 15 recording of real agent / customer service calls</li></ul>
+            </li>
+          </ol>
+          <p class="cs-body-text">I spent time "in the trenches" with agents to witness the friction of trying to gather device data and customer information, with frustrated and largely unhelpful customers. During a single ticket, agents were moving between as many as 8 different slow and cluttered tools, increasing the call time by several minutes.</p>
+        </div>
+
+        <div class="cs-block">
+          <ol class="cs-numbered-list" start="2">
+            <li>
+              <strong class="cs-label-inline">Feature Prioritization</strong>
+              <ul><li>24 stakeholders / service agent expert interviews</li></ul>
+            </li>
+          </ol>
+          <p class="cs-body-text">We identified 54 high-value features. I categorized these into "Remote Actions" (doing) and "Data Points" (knowing) to help prioritize the build.</p>
+        </div>
+
+        <div class="cs-block">
+          <ol class="cs-numbered-list" start="3">
+            <li><strong class="cs-label-inline">Audit Agent Tools</strong></li>
+          </ol>
+          <p class="cs-body-text">The previous tools meant to provide device information are cluttered, slow and not using real time data which can lead to increased call time and frustrated customers.</p>
+        </div>
+      </div>
+
+      <div class="cs-col cs-col--images">
+        <div class="cs-image-block">
+          <img src="/images/dst/journey-map.png" alt="Customer / Agent Journey Map" class="cs-image" loading="lazy">
+          <p class="cs-caption">Customer / Agent Journey Map</p>
+        </div>
+        <div class="cs-image-block">
+          <img src="/images/dst/feature-eval.png" alt="Previous Tool Feature Evaluation" class="cs-image" loading="lazy">
+          <p class="cs-caption">Previous Tool Feature Evaluation</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Take Aways -->
+  <section class="cs-takeaways">
+    <h3 class="cs-label">Take Aways</h3>
+    <div class="cs-cards-row">
+      <div class="cs-card">
+        <p class="cs-label">Complexity Requires Empathy</p>
+        <p class="cs-body-text">You can't design for support agents from an ivory tower. You have to hear the service calls first hand to understand why slow or missing data is a key frustration for the agents and the customers.</p>
+      </div>
+      <div class="cs-card">
+        <p class="cs-label">Cognitive Load Optimization</p>
+        <p class="cs-body-text">Service agents need a tool that is everything they need and nothing that they don't. Clutter just increases the cognitive load, and call times.</p>
+      </div>
+      <div class="cs-card">
+        <p class="cs-label">Overcoming the Adoption Gap</p>
+        <p class="cs-body-text">Stakeholders feared a repeat of past projects where low agent adoption led to poor ROI. To move this project forward, I would need to address this fear directly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solutions / Early Concepts -->
+  <section class="cs-section-heading">
+    <p class="cs-section-subtitle">Solutions</p>
+  </section>
+
+  <section id="design-concepts" class="cs-content-section">
+    <div class="cs-block">
+      <h3 class="cs-label">Early Concepts</h3>
+      <p class="cs-body-text cs-indent">Early concepts focused on "The Super-Tool"&mdash;combining every possible data source. However, collaborating with engineering revealed technical constraints. I pivoted to a tiered roadmap: focusing first on real-time accuracy and "Top 3" remote actions, while keeping the more complex AI-driven features as future-phase goals.</p>
+    </div>
+    <div class="cs-mockups-row">
+      <div class="cs-mockup-lofi">
+        <div class="cs-mockup-stack">
+          <img src="/images/dst/lowfi-1.png" alt="Low fidelity mockup - early concept 1" class="cs-image cs-image--shadow" loading="lazy">
+          <img src="/images/dst/lowfi-2.png" alt="Low fidelity mockup - early concept 2" class="cs-image cs-image--shadow" loading="lazy">
+        </div>
+        <p class="cs-caption" style="text-align: left;">First Concepts - Lo-fi Mockups</p>
+      </div>
+      <div class="cs-mockup-hifi">
+        <img src="/images/dst/design-for-testing.png" alt="High fidelity prototype for user validation" class="cs-image cs-image--shadow" loading="lazy">
+        <p class="cs-caption">High Fidelity prototype used for user validation Interviews</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- User Validation -->
+  <section class="cs-takeaways">
+    <div class="cs-block">
+      <h3 class="cs-label">User validation survey &amp; interviews</h3>
+      <p class="cs-body-text cs-indent">I conducted a validation study with 20 agents. The results were overwhelming:</p>
+    </div>
+    <div class="cs-cards-row">
+      <div class="cs-card-col">
+        <p class="cs-label cs-card-heading">Current Design Phase</p>
+        <div class="cs-card">
+          <p class="cs-label">Helpfulness of the dashboard</p>
+          <ul class="cs-body-text"><li><strong class="cs-label-inline">76%</strong> of participants rated this tool as very helpful</li></ul>
+          <p class="cs-label cs-card-spacer">Adoption</p>
+          <ul class="cs-body-text"><li><strong class="cs-label-inline">79%</strong> of users are <strong class="cs-label-inline">very likely</strong> to adopt the tool based on the presented design</li></ul>
+        </div>
+      </div>
+      <div class="cs-card-col">
+        <p class="cs-label cs-card-heading">Incorporation of AI in the future</p>
+        <div class="cs-card">
+          <p class="cs-body-text"><strong class="cs-label-inline">67%</strong> of the agents felt that the addition of AI would have a <strong class="cs-label-inline">positive impact.</strong></p>
+          <p class="cs-label cs-card-spacer">High value AI features:</p>
+          <ul class="cs-body-text">
+            <li>Consolidate device insights and data</li>
+            <li>Help double check their work</li>
+            <li>Suggesting solutions to device errors</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cs-card-col">
+        <p class="cs-label cs-card-heading">How to meet their needs best</p>
+        <div class="cs-card">
+          <p class="cs-label">Speed</p>
+          <ul class="cs-body-text">
+            <li>Data populating the tool</li>
+            <li>Access to information</li>
+          </ul>
+          <p class="cs-label cs-card-spacer">High Value Information (survey)</p>
+          <ul class="cs-body-text">
+            <li>8 information driven data points</li>
+            <li>Top 3 remote actions</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- The Result -->
+  <section class="cs-content-section">
+    <p class="cs-section-subtitle">The Result</p>
+
+    <div class="cs-block" style="margin-top: 20px;">
+      <h3 class="cs-label">The final designs</h3>
+      <p class="cs-body-text cs-indent">Post-testing refinements focused on optimizing information hierarchy and using purposeful color to drive user action and clarify error handling.</p>
+    </div>
+
+    <div class="cs-final-designs" style="margin-top: 20px;">
+      <img src="/images/dst/final-main.png" alt="Final Device Support Tool design" class="cs-image cs-image--shadow" loading="lazy">
+      <img src="/images/dst/final-alternate.png" alt="Final Device Support Tool design - alternate view" class="cs-image cs-image--shadow" loading="lazy">
+    </div>
+
+    <div class="cs-block" style="margin-top: 30px;">
+      <h3 class="cs-label">Impact</h3>
+      <div class="cs-impact-list cs-indent">
+        <p><strong class="cs-sidebar-heading">For Agents:</strong> <span class="cs-body-text">We optimized agent efficiency by aligning real-time device data with specific troubleshooting workflows. With this architectural foundation in place, the next evolution of the tool will integrate AI to transform raw data into high-value recommendations and strategic insights.</span></p>
+        <p><strong class="cs-sidebar-heading">For Customers:</strong> <span class="cs-body-text">Decreased and in some instances eliminates the need to interface with a customers in order to resolve printer errors.</span></p>
+        <p><strong class="cs-sidebar-heading">For the Business:</strong> <span class="cs-body-text">Beyond the $10M savings, this project birthed a secondary initiative to standardize our Cloud Fleet offerings, eliminating code duplication across the company.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- What I Learned -->
+  <section class="cs-learned">
+    <p class="cs-section-subtitle">What I learned</p>
+    <div class="cs-two-col">
+      <div class="cs-col">
+        <div class="cs-block">
+          <h3 class="cs-label">Trust the Data</h3>
+          <p class="cs-body-text">When there are many teams, people, and motivations involved in a project it can be very easy to get overwhelmed with opinions and ideas. My research acted as a shield for the user. When stakeholders wanted to add "clutter" features, I used the agent shadowing data to prove that "more" actually meant "slower."</p>
+        </div>
+      </div>
+      <div class="cs-col">
+        <div class="cs-block">
+          <h3 class="cs-label">Research is a Sales Tool</h3>
+          <p class="cs-body-text">This project required a massive backend investment. By showing leadership the high validation scores and the "79% adoption rate" before we wrote a line of code, I secured the budget and resources needed to bring DST to life.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- The End -->
+  <section class="cs-end">
+    <p class="cs-section-subtitle">The End</p>
+    <div class="cs-end-buttons">
+      <a href="/" class="btn btn-outline">Close</a>
+      <a href="/polaris.html" class="btn btn-primary">Next Project</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <a href="mailto:Nora1030@icloud.com" class="footer-link">Nora1030@icloud.com</a>
+      <a href="https://www.linkedin.com/in/nora-smith-1ba656178/" target="_blank" rel="noopener" class="footer-link footer-link--underline">LinkedIn</a>
+    </div>
+  </footer>
+
+</body>
+</html>

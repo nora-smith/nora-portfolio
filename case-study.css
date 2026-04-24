@@ -1,0 +1,961 @@
+/* ============================================
+   Case Study Styles
+   ============================================ */
+
+/* Additional token */
+:root {
+  --light-blue: #ccdde4;
+  --font-sidebar: 'Rethink Sans', sans-serif;
+}
+
+/* ============================================
+   Hero
+   ============================================ */
+.cs-hero {
+  position: relative;
+  background-color: var(--light-blue);
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-block: 30px;
+  padding-inline: max(50px, calc(50vw - 640px + 50px));
+}
+
+.cs-back-btn {
+  position: absolute;
+  top: 36px;
+  left: max(34px, calc(50vw - 640px + 34px));
+}
+
+.cs-hero-mockup {
+  width: 954px;
+  max-width: 100%;
+}
+
+.cs-hero-mockup-placeholder {
+  width: 100%;
+  aspect-ratio: 954 / 539;
+  background-color: #d0d0d0;
+  border-radius: 8px;
+}
+
+.cs-hero-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* ============================================
+   Chat RFP - "Why is this not working?" Section
+   ============================================ */
+.cs-why-row {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  width: 100%;
+}
+
+.cs-why-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.cs-why-illustration {
+  width: 348px;
+  height: 348px;
+  flex-shrink: 0;
+  background-color: var(--lightest-blue);
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 100px;
+}
+
+.cs-why-illustration img {
+  width: 256px;
+  height: auto;
+  display: block;
+}
+
+/* ============================================
+   Chat RFP - Design Solutions Images
+   ============================================ */
+.cs-chatrfp-designs {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.cs-chatrfp-sidecol {
+  width: 334px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cs-chatrfp-imgblock {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cs-chatrfp-maincol {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+/* ============================================
+   Project Overview
+   ============================================ */
+.cs-overview {
+  background-color: var(--lightest-blue);
+}
+
+.cs-overview-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 19px;
+  padding-block: 50px 80px;
+  padding-inline: max(50px, calc(50vw - 640px + 50px));
+}
+
+.cs-overview-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+  padding: 20px 0;
+  width: 100%;
+}
+
+.cs-category {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.72px;
+  color: var(--red);
+}
+
+.cs-title {
+  font-family: var(--font-heading);
+  font-size: 50px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -2.25px;
+  color: var(--navy);
+}
+
+.cs-overview-body {
+  display: flex;
+  gap: 24px;
+  width: 100%;
+}
+
+.cs-overview-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.cs-overview-content .cs-label,
+.cs-overview-content .cs-body-text,
+.cs-overview-content .cs-label-inline,
+.cs-overview-content .cs-body-text ol,
+.cs-overview-content .cs-body-text li {
+  color: var(--navy);
+}
+
+.cs-overview-sidebar {
+  width: 350px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0 20px;
+}
+
+.cs-sidebar-section {
+  border-bottom: 1px solid var(--medium-blue);
+  padding: 12px 0;
+}
+
+.cs-sidebar-section--last {
+  border-bottom: none;
+}
+
+.cs-sidebar-heading {
+  font-family: var(--font-sidebar);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.72px;
+  color: var(--navy);
+}
+
+.cs-sidebar-section ul {
+  list-style: disc;
+  padding-left: 24px;
+  font-family: var(--font-sidebar);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.72px;
+  color: var(--navy);
+  margin-top: 8px;
+}
+
+.cs-teammate {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.cs-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--medium-blue);
+}
+
+/* ============================================
+   Common Text Styles
+   ============================================ */
+.cs-label {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.72px;
+  color: var(--black);
+}
+
+.cs-label-inline {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  letter-spacing: -0.72px;
+}
+
+.cs-body-text {
+  font-family: 'Spectral', serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.72px;
+  color: var(--black);
+}
+
+.cs-body-text p {
+  margin-bottom: 12px;
+}
+
+.cs-body-text p:last-child {
+  margin-bottom: 0;
+}
+
+.cs-body-text ul,
+ul.cs-body-text {
+  list-style: disc;
+  padding-left: 24px;
+  margin: 4px 0 0 0;
+}
+
+ul.cs-body-text {
+  margin-top: 0;
+}
+
+.cs-indent {
+  padding-left: 8px;
+}
+
+.cs-caption {
+  font-family: 'Spectral', serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.63px;
+  color: var(--black);
+  text-align: right;
+}
+
+/* ============================================
+   Section Headings
+   ============================================ */
+.cs-section-heading {
+  padding-block: 40px;
+  padding-inline: max(50px, calc(50vw - 640px + 50px));
+  text-align: left;
+}
+
+.cs-heading-red {
+  font-family: var(--font-heading);
+  font-size: 50px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -2.25px;
+  color: var(--red);
+}
+
+.cs-section-subtitle {
+  font-family: var(--font-body);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.45;
+  letter-spacing: -0.12px;
+  color: var(--red);
+}
+
+/* ============================================
+   Content Blocks
+   ============================================ */
+.cs-block {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cs-content-section {
+  padding-block: 40px;
+  padding-inline: max(50px, calc(50vw - 640px + 50px));
+}
+
+.cs-two-col {
+  display: flex;
+  gap: 24px;
+}
+
+.cs-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cs-col--images {
+  width: 576px;
+  flex: none;
+  gap: 40px;
+}
+
+.cs-two-col--research {
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.cs-callout {
+  border: 1px solid #c8c8c8;
+  padding: 8px;
+  max-width: 434px;
+}
+
+.cs-numbered-list {
+  padding-left: 24px;
+  font-family: var(--font-heading);
+  font-size: 16px;
+  line-height: 1.25;
+  letter-spacing: -0.72px;
+}
+
+.cs-numbered-list ul {
+  list-style: disc;
+  padding-left: 24px;
+  font-family: 'Spectral', serif;
+  font-weight: 400;
+}
+
+/* ============================================
+   Images
+   ============================================ */
+.cs-image {
+  width: 100%;
+  border-radius: 4px;
+  display: block;
+}
+
+.cs-image-block {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cs-image-stack {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 0;
+  height: 340px;
+  overflow: hidden;
+  padding: 0 20px;
+}
+
+.cs-image-stack img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.cs-image-placeholder {
+  background-color: #e8e8e8;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: #888;
+  padding: 20px;
+  text-align: center;
+}
+
+.cs-final-designs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.cs-mockups-row {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+  align-items: flex-start;
+}
+
+.cs-mockup-lofi {
+  width: 329px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cs-mockup-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cs-mockup-hifi {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* ============================================
+   Impact List (DST, Polaris, Chat RFP)
+   ============================================ */
+.cs-impact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cs-impact-list p {
+  font-family: 'Spectral', serif;
+  font-size: 16px;
+  line-height: 1.25;
+  letter-spacing: -0.72px;
+  color: var(--black);
+}
+
+/* ============================================
+   Cards
+   ============================================ */
+.cs-takeaways {
+  background-color: var(--lightest-blue);
+  padding-block: 40px;
+  padding-inline: max(50px, calc(50vw - 640px + 50px));
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cs-cards-row {
+  display: flex;
+  gap: 12px;
+  align-items: stretch;
+}
+
+.cs-card-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cs-card-heading {
+  padding-left: 8px;
+}
+
+.cs-card {
+  flex: 1;
+  background-color: var(--light-blue);
+  border-radius: 4px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cs-card-spacer {
+  margin-top: 8px;
+}
+
+/* ============================================
+   Numbered Steps (Polaris pattern)
+   ============================================ */
+.cs-step {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 0 0 24px;
+}
+
+.cs-step-number {
+  width: 84px;
+  height: 84px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--light-blue);
+  border-radius: 100px;
+  font-family: var(--font-heading);
+  font-size: 50px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -2.25px;
+  color: var(--navy);
+}
+
+.cs-step-content {
+  flex: 1;
+}
+
+/* ============================================
+   Alignment Visual (Polaris Step 1)
+   ============================================ */
+.cs-alignment-visual {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 0 75px 0 150px;
+  margin-top: 20px;
+}
+
+.cs-alignment-row {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.cs-alignment-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.cs-alignment-full {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+/* ============================================
+   Before/After Comparisons
+   ============================================ */
+.cs-comparison {
+  display: flex;
+  gap: 20px;
+  padding-left: 104px;
+}
+
+.cs-comparison--offset {
+  padding-left: 250px;
+}
+
+.cs-comparison-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.cs-comparison-item--large {
+  flex: 1;
+}
+
+.cs-comparison-image {
+  border-radius: 4px;
+  box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.3), 0px 2px 6px 2px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.cs-comparison-image--tall {
+  max-height: 746px;
+  width: 237px;
+}
+
+.cs-comparison-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ============================================
+   Quote
+   ============================================ */
+.cs-quote {
+  padding: 20px;
+}
+
+.cs-sub-block {
+  padding-left: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 10px;
+}
+
+.cs-quote-text {
+  font-family: 'Spectral', serif;
+  font-size: 24px;
+  font-weight: 500;
+  font-style: italic;
+  line-height: 1.45;
+  letter-spacing: -0.12px;
+  color: var(--black);
+}
+
+.cs-quote-attribution {
+  font-family: 'Spectral', serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.63px;
+  color: var(--black);
+  margin-top: 19px;
+}
+
+/* ============================================
+   Accessibility Audit (Polaris)
+   ============================================ */
+.cs-a11y-audit {
+  display: flex;
+  gap: 12px;
+  padding-left: 150px;
+  align-items: flex-start;
+}
+
+.cs-a11y-issue {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex-shrink: 0;
+  width: 228px;
+}
+
+.cs-a11y-image img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.cs-a11y-screenshot {
+  flex-shrink: 0;
+  width: 594px;
+  border-radius: 4px;
+  box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.3), 0px 2px 6px 2px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.cs-a11y-screenshot img {
+  width: 100%;
+  display: block;
+}
+
+.cs-a11y-issues-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  justify-content: center;
+}
+
+.cs-contrast-badge {
+  background-color: #00ad21;
+  border-radius: 4px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-family: var(--font-heading);
+  font-size: 16px;
+  color: var(--white);
+  letter-spacing: -0.72px;
+  box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.3), 0px 2px 6px 0px rgba(0, 0, 0, 0.15);
+  margin-top: 8px;
+}
+
+/* ============================================
+   Migration Images (Polaris)
+   ============================================ */
+.cs-migration-images {
+  display: flex;
+  gap: 24px;
+  padding-left: 150px;
+}
+
+.cs-migration-main {
+  flex-shrink: 0;
+  width: 642px;
+}
+
+.cs-migration-modes {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.cs-image--shadow {
+  border-radius: 4px;
+  box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.3), 0px 2px 6px 2px rgba(0, 0, 0, 0.15);
+}
+
+/* ============================================
+   Three-column layout
+   ============================================ */
+.cs-three-col {
+  display: flex;
+  gap: 20px;
+}
+
+/* ============================================
+   Result Layout (Polaris)
+   ============================================ */
+.cs-result-layout {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.cs-result-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cs-result-visual {
+  flex-shrink: 0;
+}
+
+.cs-result-pill {
+  width: 420px;
+  height: 254px;
+  background-color: #f3f3f3;
+  border-radius: 100px;
+}
+
+/* ============================================
+   What I Learned
+   ============================================ */
+.cs-learned {
+  background-color: var(--light-blue);
+  padding-block: 40px;
+  padding-inline: max(50px, calc(50vw - 640px + 50px));
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ============================================
+   The End
+   ============================================ */
+.cs-end {
+  background-color: var(--lightest-blue);
+  border-bottom: 1px solid #c8c8c8;
+  padding-block: 40px;
+  padding-inline: max(50px, calc(50vw - 640px + 50px));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 19px;
+}
+
+.cs-end-buttons {
+  display: flex;
+  gap: 19px;
+}
+
+/* ============================================
+   Responsive
+   ============================================ */
+@media (max-width: 1024px) {
+  .cs-title {
+    font-size: clamp(32px, 4vw, 50px);
+  }
+
+  .cs-overview-sidebar {
+    width: 280px;
+  }
+
+  .cs-col--images {
+    width: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .cs-hero {
+    min-height: 400px;
+    padding: 60px 24px 30px;
+  }
+
+  .cs-overview-header {
+    padding: 40px 24px;
+  }
+
+  .cs-overview-body {
+    flex-direction: column;
+  }
+
+  .cs-overview-sidebar {
+    width: 100%;
+  }
+
+  .cs-section-heading,
+  .cs-content-section,
+  .cs-takeaways,
+  .cs-learned,
+  .cs-end {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .cs-two-col {
+    flex-direction: column;
+  }
+
+  .cs-col--images {
+    width: 100%;
+  }
+
+  .cs-cards-row {
+    flex-direction: column;
+  }
+
+  .cs-final-designs {
+    grid-template-columns: 1fr;
+  }
+
+  .cs-mockups-row {
+    flex-direction: column;
+  }
+
+  .cs-mockup-lofi {
+    width: 100%;
+  }
+
+  .cs-title {
+    font-size: 28px;
+  }
+
+  .cs-heading-red {
+    font-size: 32px;
+  }
+
+  .cs-comparison,
+  .cs-comparison--offset {
+    padding-left: 0;
+    flex-direction: column;
+  }
+
+  .cs-comparison-image--tall {
+    width: 100%;
+    max-height: 400px;
+  }
+
+  .cs-why-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cs-why-illustration {
+    margin-right: 0;
+    margin-inline: auto;
+  }
+
+  .cs-chatrfp-designs {
+    flex-direction: column;
+  }
+
+  .cs-chatrfp-sidecol {
+    width: 100%;
+  }
+
+  .cs-alignment-visual {
+    padding: 0;
+  }
+
+  .cs-alignment-row {
+    flex-direction: column;
+  }
+
+  .cs-a11y-audit {
+    padding-left: 0;
+    flex-direction: column;
+  }
+
+  .cs-a11y-issue {
+    width: 100%;
+  }
+
+  .cs-a11y-screenshot {
+    width: 100%;
+  }
+
+  .cs-migration-images {
+    padding-left: 0;
+    flex-direction: column;
+  }
+
+  .cs-migration-main {
+    width: 100%;
+  }
+
+  .cs-three-col {
+    flex-direction: column;
+  }
+
+  .cs-result-layout {
+    flex-direction: column;
+  }
+
+  .cs-result-pill {
+    width: 100%;
+    max-width: 420px;
+    height: 160px;
+  }
+
+  .cs-step-number {
+    width: 60px;
+    height: 60px;
+    font-size: 36px;
+  }
+}
