@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Software Accessibility - Nora's Portfolio</title>
+  <meta name="description" content="Case study: Building Xerox's software accessibility practice from zero — training, tooling, governance, and design system integration.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alice&family=Capriola&family=Rethink+Sans:wght@600&family=Spectral:ital,wght@0,400;0,500;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/case-study.css">
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="cs-hero">
+    <a href="/" class="btn btn-secondary cs-back-btn">Close</a>
+    <div class="cs-hero-mockup">
+      <video class="cs-hero-video" autoplay muted loop playsinline poster="/images/accessibility/hero-poster.png">
+        <source src="/images/accessibility/hero.mp4" type="video/mp4">
+        <source src="/images/accessibility/hero.webm" type="video/webm">
+        <img src="/images/accessibility/hero-poster.png" alt="WCAG accessibility reporting tool dashboard">
+      </video>
+    </div>
+  </section>
+
+  <!-- Project Overview -->
+  <section class="cs-overview">
+    <header class="cs-overview-header">
+      <div class="cs-overview-intro">
+        <span class="cs-category">Software Accessibility</span>
+        <h1 class="cs-title">Building Xerox's Software Accessibility Practice from Zero</h1>
+      </div>
+
+      <div class="cs-overview-body">
+        <div class="cs-overview-content">
+          <div class="cs-block">
+            <h3 class="cs-label">The Challenge</h3>
+            <div class="cs-body-text cs-indent">
+              <p>In late 2024, Lexmark's software business was entering a new phase. Our cloud platforms had exponentially grown in the last decade, mobile applications were expanding in the app stores, and we were onboarding larger enterprise and federal customers than ever before. At the same time, the European Accessibility Act was about to take effect, bringing real legal exposure for software sold into the EU.</p>
+              <p>One problem: in a company that had always been hardware-first, no one owned software accessibility. Our products had never been accessibility-tested. No VPATs existed. Our development teams had never been trained. There was no reporting tool, no governance, no process. A decade of software development had shipped without a single formal accessibility review.</p>
+              <p>I recognized the gap, made the business case, and built the function.</p>
+            </div>
+          </div>
+
+          <div class="cs-block">
+            <h3 class="cs-label">The Solution</h3>
+            <div class="cs-body-text cs-indent">
+              <p>Over the following 18 months, I established Lexmark's (now Xerox's) software accessibility practice end to end &mdash; training, tooling, governance, and design system integration. Today I serve as the combined company's Software Accessibility Mandate Owner and co-hold a seat on the ITIC council. In 2025 I was awarded the company's Global Vision Champion Award for this work.</p>
+              <p><strong class="cs-label-inline">The Bottom Line:</strong> In the first year we back-tested all 15+ core software products, logged and began remediating hundreds of accessibility defects, closed nearly 300 accessibility bugs within our Polaris design system alone, shipped multiple products that followed WCAG 2.1 AA guidelines, and positioned the company ahead of European Accessibility Act enforcement.</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="cs-overview-sidebar">
+          <div class="cs-sidebar-section">
+            <span class="cs-sidebar-heading">My Role:</span>
+            <ul>
+              <li>Lexmark Software Accessibility Lead (self-initiated)</li>
+              <li>W3C Certified Accessibility Specialist</li>
+              <li>Mandate Owner, Xerox Software Accessibility</li>
+              <li>ITIC Council Representative (shared seat)</li>
+            </ul>
+          </div>
+
+          <div class="cs-sidebar-section cs-sidebar-section--last">
+            <span class="cs-sidebar-heading">Timeline: October 2024 &ndash; present</span>
+          </div>
+        </aside>
+      </div>
+    </header>
+  </section>
+
+  <!-- The Full Story -->
+  <section class="cs-section-heading">
+    <h2 class="cs-heading-red">The Full Story</h2>
+  </section>
+
+  <!-- How it Begun -->
+  <section class="cs-content-section">
+    <p class="cs-section-subtitle">How it Begun</p>
+
+    <div class="cs-block" style="margin-top: 20px;">
+      <h3 class="cs-label">Stumbling Upon the Gap</h3>
+      <div class="cs-body-text cs-indent">
+        <p>While updating our cloud software design system, I started researching accessibility to improve the components I was building. At the same time, a round of layoffs meant the company's single part-time accessibility contact (historically focused on hardware) had retired, and the responsibility passed informally to a hardware UX colleague. She recruited me to look into the software side.</p>
+        <p>What I found was a vacuum. When I asked teams across the company whether accessibility had ever been considered, the answers were blank stares, "I don't think we do that," or outright deflection. Only a handful of testers had ever performed any accessibility work, and the bugs logged had rarely been prioritized.</p>
+        <p>Two realities converged and made this urgent: our software was now reaching far more users than it ever had, and we were creeping more into federal and public usage of our software products and mobile applications. The European Accessibility Act was coming into force, and products in its scope without accessibility documentation would be exposed to real legal and commercial risk.</p>
+        <p>I knew I needed to become an expert, and fast. I'm someone who learns by going deep, so I went deep. I took the W3C software accessibility certification, worked through articles, podcasts, and videos until I didn't just understand the compliance requirements but could speak to the technical implementation behind them. By the time I walked into my first conversation with leadership, I wasn't asking for permission to explore the problem. I already had the strategy.</p>
+      </div>
+    </div>
+
+    <div class="cs-block" style="margin-top: 24px;">
+      <h3 class="cs-label">Making the Case to Leadership</h3>
+      <div class="cs-body-text cs-indent">
+        <p>Through dozens of meetings with managers and leadership across the software organization, I framed accessibility not as an ethical add-on but as a converging risk: regulatory exposure under the EAA, contract-eligibility risk for federal and enterprise pursuits that required VPATs, and a decade of accumulated compliance debt across mature products. The response I eventually earned was the one I needed: "We see this is a problem. Now what? How do we undo a decade of bad practices?"</p>
+        <p>I pitched a four-part strategy:</p>
+        <ol>
+          <li>Educate developers, designers, and testers across all core products.</li>
+          <li>Back-test the existing product portfolio to understand the scope of remediation.</li>
+          <li>Remediate based on severity, prioritizing the highest-risk products first.</li>
+          <li>Produce VPATs for each remediated product.</li>
+        </ol>
+        <p>Leadership green-lit the plan. I had no team, no budget, and no roadmap. That part was on me to figure out.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Building the Foundation -->
+  <section class="cs-content-section">
+    <p class="cs-section-subtitle">Building the Foundation</p>
+
+    <div class="cs-block" style="margin-top: 20px;">
+      <h3 class="cs-label">The Accessibility Avengers</h3>
+      <p class="cs-body-text cs-indent">To build the curriculum with real credibility, I recruited a cross-functional coalition of developers and testers who had either prior accessibility exposure or a genuine interest in the work. This group (I called them the Accessibility Avengers) shaped the training materials, vetted the resources, and became the internal evangelists who made adoption possible. They were the reason the practice could scale faster than one person could push it.</p>
+    </div>
+
+    <div class="cs-block" style="margin-top: 24px;">
+      <h3 class="cs-label">Training</h3>
+      <p class="cs-body-text cs-indent">Sending hundreds of developers through paid external training wasn't financially realistic. So I partnered with our internal SkillSoft team to build something homegrown: a curriculum designed specifically for front-end developers and QA testers, with curated bootcamps, practical exercises, and a clear set of resources and tools to help them get started.</p>
+    </div>
+
+    <div class="cs-block" style="margin-top: 24px;">
+      <h3 class="cs-label">Building the Tools</h3>
+      <p class="cs-body-text cs-indent">Several of the Accessibility Avengers volunteered their quarterly innovation sprint to co-build a custom accessibility reporting tool. The tool allows testers to log product performance against WCAG 2.1 AA guidelines, integrates directly with Azure DevOps for bug tracking, and generates formal Accessibility Conformance Reports for tested products. This single piece of tooling turned accessibility from a thing teams intended to do into something they could measure, prove, and ship against. It also gave leadership a portfolio-level view of accessibility progress, which made the continued investment case self-renewing.</p>
+    </div>
+
+    <div class="cs-report-group">
+      <div class="cs-report-stack">
+        <figure class="cs-report-figure">
+          <img src="/images/accessibility/reporting-landing.png" alt="WCAG reporting tool landing page" loading="lazy">
+          <figcaption class="cs-caption">WCAG reporting tool &ndash; Landing page</figcaption>
+        </figure>
+        <figure class="cs-report-figure">
+          <img src="/images/accessibility/reporting-testcase.png" alt="Example of a test case in the WCAG reporting tool" loading="lazy">
+          <figcaption class="cs-caption">WCAG reporting tool &ndash; example of a test case</figcaption>
+        </figure>
+      </div>
+      <div class="cs-report-side">
+        <figure class="cs-report-figure">
+          <img src="/images/accessibility/reporting-acr.png" alt="Generated Accessibility Conformance Report" loading="lazy">
+          <figcaption class="cs-caption">Accessibility Conformance Report</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="cs-block" style="margin-top: 24px;">
+      <h3 class="cs-label">The Moment the Culture Turned</h3>
+      <p class="cs-body-text cs-indent">I ran a three-day workshop to bring it all together. The moment that changed everything came on day two: I brought in a developer from the Bluegrass Council of the Blind &mdash; a highly skilled developer in his own right, and someone who is almost completely blind. I wanted a speaker who could meet our engineering team at their own technical level, and he delivered. He answered their questions with both deep expertise and lived experience at the same time. Watching developers connect the human reality of their users to the actual code they wrote every day was the most valuable hour of the entire initiative. You could feel the room shift.</p>
+    </div>
+
+    <div class="cs-block" style="margin-top: 24px;">
+      <h3 class="cs-label">Embedding Accessibility at the Component Level</h3>
+      <p class="cs-body-text cs-indent">The highest-leverage move was the simplest: fix accessibility inside Polaris itself. Nearly 300 component-level bugs closed &mdash; contrast, keyboard interactions, ARIA labeling, focus management. When the library shipped, every team building on it inherited the fixes without doing a thing. That's the power of working at the system level.</p>
+    </div>
+  </section>
+
+  <!-- The Result -->
+  <section class="cs-content-section">
+    <p class="cs-section-subtitle">Adoption &amp; Impact</p>
+    <div class="cs-body-text cs-indent" style="margin-top: 12px;">
+      <p>What followed surprised even me. Development teams began adding accessibility criteria to their Definition of Done checklists. Test teams adopted the reporting tool and began systematically back-testing legacy products. Within the first year, all 15+ core software products were back-tested, with hundreds of accessibility bugs logged and prioritized for remediation. The reporting tool expanded to cover mobile products. Multiple products shipped at close-to-WCAG 2.1 AA compliance &mdash; proof that the pipeline worked.</p>
+      <p>The clearest sign that it stuck: I used to field dozens of accessibility questions a week as teams adjusted. Today I field almost none. Some of the same developers who were initially skeptical are now advocating for accessibility improvements in third-party plug-ins and adjacent software our products depend on. The practice has outgrown dependence on me, which was always the goal.</p>
+      <p>After the Xerox merger, my mandate expanded to a much larger portfolio. My co-lead and I also delivered a guest lecture on accessibility across hardware and software products at the University of Kentucky School of Product Design &mdash; standing in front of a room of designers who were exactly where I had been a few years earlier, before I knew any of this mattered. Getting to be the person who plants that seed early, before they've shipped a single product without thinking about who might be left out, felt like the whole point.</p>
+    </div>
+
+    <div class="cs-photo-pair">
+      <figure class="cs-photo-figure">
+        <img src="/images/accessibility/uk-lecture-1.png" alt="Nora delivering a guest lecture at the University of Kentucky School of Product Design" loading="lazy">
+        <figcaption class="cs-caption">University of Kentucky School of Product Design &ndash; Guest Lecture</figcaption>
+      </figure>
+      <figure class="cs-photo-figure">
+        <img src="/images/accessibility/uk-lecture-2.png" alt="Audience at the University of Kentucky accessibility guest lecture" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- What I Learned -->
+  <section class="cs-learned">
+    <p class="cs-section-subtitle">What I learned</p>
+    <div class="cs-three-col">
+      <div class="cs-col">
+        <div class="cs-block">
+          <h3 class="cs-label">See the gap, build the function</h3>
+          <p class="cs-body-text">The most important work is often the work nobody has been asked to do yet.</p>
+        </div>
+      </div>
+      <div class="cs-col">
+        <div class="cs-block">
+          <h3 class="cs-label">Influence is built layer by layer</h3>
+          <p class="cs-body-text">W3C certification gave me technical credibility. The business case gave me a seat at the table. The Avengers gave me peer credibility. The workshop gave the work its human weight. None of it would have landed without the others.</p>
+        </div>
+      </div>
+      <div class="cs-col">
+        <div class="cs-block">
+          <h3 class="cs-label">Build for durability</h3>
+          <p class="cs-body-text">A practice that only runs because one person keeps pushing it isn't a practice, it's a dependency. Everything I built here was designed to outlast me. That's the difference between a project and a capability.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- The End -->
+  <section class="cs-end">
+    <p class="cs-section-subtitle">The End</p>
+    <div class="cs-end-buttons">
+      <a href="/" class="btn btn-outline">Close</a>
+      <a href="/chatrfp.html" class="btn btn-primary">Next Project</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <a href="mailto:Nora1030@icloud.com" class="footer-link">Nora1030@icloud.com</a>
+      <a href="https://www.linkedin.com/in/nora-smith-1ba656178/" target="_blank" rel="noopener" class="footer-link footer-link--underline">LinkedIn</a>
+    </div>
+  </footer>
+
+</body>
+</html>

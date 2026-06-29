@@ -47,6 +47,82 @@
   object-fit: contain;
 }
 
+.cs-hero-video {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  box-shadow: var(--card-shadow);
+  background-color: var(--white);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cs-hero-video {
+    /* Poster image is shown instead of autoplaying motion */
+    content: normal;
+  }
+}
+
+/* ============================================
+   Accessibility - Reporting Tool image group
+   ============================================ */
+.cs-report-group {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  margin-top: 20px;
+  padding-inline: 37px;
+}
+
+.cs-report-stack {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cs-report-side {
+  width: 358px;
+  flex-shrink: 0;
+}
+
+.cs-report-figure {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cs-report-figure img {
+  width: 100%;
+  border-radius: 4px;
+  box-shadow: var(--card-shadow);
+  display: block;
+}
+
+/* ============================================
+   Accessibility - Result photo pair
+   ============================================ */
+.cs-photo-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.cs-photo-figure {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cs-photo-figure img {
+  width: 100%;
+  border-radius: 4px;
+  box-shadow: var(--card-shadow);
+  display: block;
+}
+
 /* ============================================
    Chat RFP - "Why is this not working?" Section
    ============================================ */
@@ -957,5 +1033,18 @@ ul.cs-body-text {
     width: 60px;
     height: 60px;
     font-size: 36px;
+  }
+
+  .cs-report-group {
+    flex-direction: column;
+    padding-inline: 0;
+  }
+
+  .cs-report-side {
+    width: 100%;
+  }
+
+  .cs-photo-pair {
+    grid-template-columns: 1fr;
   }
 }
